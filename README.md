@@ -71,3 +71,4 @@ This project simulates a customized headless CMS workflow (inspired by Payload C
 ---
 
 If you want, I can add: ✅ Dockerfile + production Uvicorn configuration, ✅ Alembic migrations, ✅ extended admin UI mock (React), or ✅ role-based permission decorators. Which would you like next? 💬
+
