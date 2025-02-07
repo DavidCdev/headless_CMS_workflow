@@ -28,3 +28,4 @@ def startup_event():
 @app.get("/")
 def root():
     return {"status": "ok", "service": "Payload CMS Sim"}
+
