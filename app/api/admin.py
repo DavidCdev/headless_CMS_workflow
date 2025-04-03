@@ -35,3 +35,4 @@ def promote(username: str, role: str, db: Session = Depends(get_db), admin=Depen
     db.commit()
     db.refresh(user)
     return user
+
