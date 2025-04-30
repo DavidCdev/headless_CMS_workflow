@@ -24,3 +24,4 @@ def publish(content_id: int, db: Session = Depends(get_db), user=Depends(get_cur
 @router.get("/", response_model=list[ContentOut])
 def list_all(db: Session = Depends(get_db)):
     return crud.list_contents(db)
+
