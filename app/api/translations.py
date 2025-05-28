@@ -23,3 +23,4 @@ def approve(translation_id: int, db: Session = Depends(get_db), user=Depends(get
     if not t:
         raise HTTPException(404, "Translation not found")
     return t
+
