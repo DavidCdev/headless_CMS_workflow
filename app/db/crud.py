@@ -66,3 +66,4 @@ def add_media(db: Session, filename: str, url: str, uploaded_by: int):
 
 def list_media(db: Session, skip: int = 0, limit: int = 100):
     return db.query(models.Media).offset(skip).limit(limit).all()
+
