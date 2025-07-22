@@ -56,3 +56,4 @@ class Media(Base):
     uploaded_by = Column(Integer, ForeignKey("users.id"))
 
     uploader = relationship("User", back_populates="media")
+
