@@ -8,3 +8,4 @@ class MediaOut(BaseModel):
 
     class Config:
         orm_mode = True
+
