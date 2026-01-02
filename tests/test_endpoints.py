@@ -17,3 +17,4 @@ def test_ingest_and_list():
     r2 = client.get("/content/")
     assert r2.status_code == 200
     assert len(r2.json()) >= 1
+
