@@ -62,3 +62,4 @@ def get_current_user(x_api_key: str | None = Header(None), authorization: str | 
         return user
 
     raise HTTPException(status_code=401, detail="Not authenticated")
+
